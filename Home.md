@@ -1,2 +1,4 @@
-Welcome to the coin-tracker wiki!
+# Coin Tracker
+
+Bem vindo à documentação do _Coin Tracker_!
 
