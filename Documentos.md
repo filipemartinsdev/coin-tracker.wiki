@@ -2,4 +2,4 @@
 - [Estudo de Caso](https://github.com/user-attachments/files/27480287/Estudo.de.Caso.-.Coin.Tracker.pdf)
 - [Modelagem UML](https://github.com/user-attachments/files/27480288/Modelagem.UML.-.Coin.Tracker.pdf)
 - [Projeto prático](https://github.com/user-attachments/files/27569691/Projeto.pratico.-.Coin.Tracker.pdf)
-- [Diagrama de Classes] <img width="1600" height="880" alt="Diagrama de Classes" src="https://github.com/user-attachments/assets/8b41e958-0f7a-40bb-a762-93050e5e8305" />
+- [Diagrama de Classes](https://github.com/user-attachments/assets/8b41e958-0f7a-40bb-a762-93050e5e8305)
