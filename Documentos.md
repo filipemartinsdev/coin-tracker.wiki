@@ -1,1 +1,1 @@
-- [Documento Final - Coin Tracker.pdf](https://github.com/user-attachments/files/28075489/Documento.Final.-.Coin.Tracker.pdf)
+- [Documento Final - Coin Tracker (PDF)](https://github.com/user-attachments/files/28075489/Documento.Final.-.Coin.Tracker.pdf)
