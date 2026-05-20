@@ -1,5 +1,1 @@
-- [Escopo inicial (PDF)](https://github.com/user-attachments/files/27480183/Documento.Inicial.-.Coin.Tracker.pdf)
-- [Estudo de Caso (PDF)](https://github.com/user-attachments/files/27480287/Estudo.de.Caso.-.Coin.Tracker.pdf)
-- [Modelagem UML (PDF)](https://github.com/user-attachments/files/27569968/Modelagem.UML.-.Coin.Tracker.pdf)
-- [Projeto prático (PDF)](https://github.com/user-attachments/files/27569691/Projeto.pratico.-.Coin.Tracker.pdf)
-- [Diagrama de Classes (PNG)](https://github.com/user-attachments/assets/8b41e958-0f7a-40bb-a762-93050e5e8305)
+- [Documento Final - Coin Tracker.pdf](https://github.com/user-attachments/files/28075489/Documento.Final.-.Coin.Tracker.pdf)
